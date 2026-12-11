@@ -112,3 +112,4 @@ public class NPC3 : MonoBehaviour
     }
 }
 
+Amir created task 3 Dea made task 1 and 2 Video: https://www.youtube.com/watch?v=17cAqXvJu_s
